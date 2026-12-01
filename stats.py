@@ -46,7 +46,7 @@ df.plot(
     legend=False
 )
 
-plt.title("CyberIQ Simulated Task Completion Time")
+plt.title("Task Completion Time")
 plt.ylabel("Mean Time (minutes)")
 plt.xlabel("Usability Test Task")
 plt.xticks(rotation=35, ha="right")
